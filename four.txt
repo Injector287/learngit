@@ -1,3 +1,2 @@
-B I G
-F O U R
+four
 4
